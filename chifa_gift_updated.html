@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#24152f"><title>هدية شيفاء 💜</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap');
+*{box-sizing:border-box}body{margin:0;min-height:100vh;padding:24px;display:grid;place-items:center;overflow-x:hidden;font-family:Cairo,system-ui,sans-serif;color:#fff4f8;background:radial-gradient(ellipse at 50% 0%,#57304f,#25172f 45%,#120d19)}
+.card{width:min(100%,520px);text-align:center;padding:32px 22px;border:1px solid #ffffff25;border-radius:28px;background:#ffffff0d;box-shadow:0 25px 80px #0008}
+.kicker{color:#f5b8d0;font-size:13px;letter-spacing:2px}h1{font-size:clamp(30px,8vw,43px);margin:12px 0;color:#ffe5f0}h1 span{color:#c9a7ff}.sub{color:#e7d7e7;line-height:2}.divider{color:#e6a8ca;letter-spacing:9px;margin:18px}
+.gift{font-size:88px;margin:18px;animation:bob 2s ease-in-out infinite}@keyframes bob{50%{transform:translateY(-9px) rotate(3deg)}}
+button{border:0;border-radius:999px;padding:14px 27px;background:linear-gradient(100deg,#f1a8c9,#c9a7ff);color:#2a1730;font:800 16px Cairo;cursor:pointer}
+#letter{display:none;text-align:right;background:#fff7fb;color:#452b43;border-radius:20px;padding:20px;margin-top:24px;line-height:2.1;font-size:16px;animation:appear .6s ease}
+#letter h2{text-align:center;color:#a34f83;margin:0 0 12px}#letter p{margin:8px 0}.signature{text-align:left;color:#96558a;font-weight:800}
+.hint{font-size:12px;color:#cbb8cd;margin-top:18px}footer{font-size:11px;color:#b9a6bd;margin-top:24px}
+.heart{position:fixed;bottom:-30px;pointer-events:none;animation:up linear forwards}@keyframes up{to{transform:translateY(-110vh) rotate(35deg);opacity:0}}
+@keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+</style></head>
+<body><main class="card">
+<div class="kicker">رسالة صغيرة من القلب ✨</div><h1>إلى <span>شيفاء</span> 💜</h1>
+<p class="sub">كاين كلام يخرج من القلب… وحبيت هاذ المرة نقولهولك كامل.</p>
+<div class="divider">✧ ✧ ✧</div><p>حضّرتلك مفاجأة صغيرة…</p><div class="gift">🎁</div>
+<button id="openBtn">افتحي هديتك 💌</button>
+<section id="letter" aria-live="polite">
+<h2>إلى شفشوفتي، فلوستي ❤️</h2>
+<p>نحبك شفشوفتي، نتي أهم حاجة في حياتي، وربي يخليك ليا إن شاء الله وما يحرمنيش منك ومن ضحكتك.</p>
+<p>دخلنا عام جديد فيه أهداف وطموحات، والأهم فيهم هي فلوستي ❤️ اللي نبغيها من قلبي.</p>
+<p>وربي يحققلك كل أمانيك إن شاء الله، ويسهّلك في أي حاجة فراسك.</p>
+<p>ليابس، اداكا نبغيك… مممممواااااح! 😘</p>
+<p class="signature">ديما ليك… ❤️</p>
+</section>
+<p class="hint" id="hint">اضغطي على الهدية واكتشفي المفاجأة</p><footer>صُنعت بكل حب لشيفاء · 2026</footer>
+</main>
+<script>
+const btn=document.getElementById('openBtn'),letter=document.getElementById('letter'),hint=document.getElementById('hint');
+function heart(){const e=document.createElement('span');e.className='heart';e.textContent=['💜','💗','💕','✨'][Math.floor(Math.random()*4)];e.style.left=Math.random()*100+'vw';e.style.fontSize=(14+Math.random()*18)+'px';e.style.animationDuration=(4+Math.random()*4)+'s';document.body.appendChild(e);setTimeout(()=>e.remove(),8500)}
+btn.addEventListener('click',()=>{letter.style.display='block';btn.textContent='نحبك شيفاء 💜';btn.disabled=true;hint.textContent='نتمنى هاذ الرسالة ترسم ابتسامة على وجهك';for(let i=0;i<22;i++)setTimeout(heart,i*110)});
+</script></body></html>
